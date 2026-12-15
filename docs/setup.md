@@ -1,7 +1,5 @@
 # Setup guide
 
-The same guide, with pictures, is at [rekatur.com/izzaham-cad-setup](https://rekatur.com/izzaham-cad-setup).
-
 ## 1. Install
 
 1. Get a serial key: [try free for 7 days](https://licence.rekatur.com/v1/trial) (no card) or [start for RM15](https://licence.rekatur.com/v1/buy). The next page has your key and the download link.
