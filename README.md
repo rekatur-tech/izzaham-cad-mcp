@@ -2,7 +2,7 @@
 
 **MCP server · agent skill · command line (`izzcad`) · side panel**
 
-Izzaham CAD lets the AI you already use read the drawing open in AutoCAD and, when you switch drawing on, draw in it on your own layers. It checks your plans against UBBL (Malaysia), automates the repeat drafting work, and keeps you in control: off-standard work waits for your approval, and every batch is one Ctrl+Z.
+**Izzaham CAD draws straight into the drawing open in AutoCAD.** Real lines, doors, text and dimensions on your own layers, with no export or import. The AI you already use reads the drawing, plans the work, and draws it once you switch drawing on. It also checks your plans against UBBL (Malaysia) and automates the repeat drafting work. You stay in control: off-standard work waits for your approval, and every batch is one Ctrl+Z.
 
 [Try 7 days free](https://licence.rekatur.com/v1/trial) · [Buy (RM15 first 30 days)](https://rekatur.com/izzaham-cad#buy) · [Setup guide](https://rekatur.com/izzaham-cad-setup) · [Website](https://rekatur.com/izzaham-cad)
 
@@ -20,10 +20,11 @@ Izzaham CAD lets the AI you already use read the drawing open in AutoCAD and, wh
 
 ## What it does
 
+- **Draws in your open drawing:** lines, polylines, doors, text, hatches and dimensions go straight into the DWG you have open, as normal AutoCAD objects you can edit. No file to export, convert or import.
 - **Reads the drawing:** layer audit against your standard, counts of doors and windows, room names and areas, text search (including inside title blocks), dimensions, block attributes, a one-call inventory.
 - **Checks the rules:** room sizes against UBBL by-law 39, submission sheet check, Bomba travel distance measured 300 mm clear of walls.
 - **Automates drafting:** Quick draw (grid lines on wall centres, dimension walls, hatch areas, room name and area, number doors and windows), saved recipes you run again on the next drawing, and job plans for big jobs that you approve once.
-- **Draws on your layers:** standard work goes on the right layer at once; anything off the standard, or any change to work the AI did not draw, waits for you. Protected layers (title blocks, revisions, stamps) are never touched.
+- **Keeps to your layers:** standard work goes on the right layer at once; anything off the standard, or any change to work the AI did not draw, waits for you. Protected layers (title blocks, revisions, stamps) are never touched.
 - **Traces PDFs:** copies a CAD PDF's lines into the drawing on reference layers you check before merging.
 - **Never** starts, closes or saves AutoCAD, and never sends AutoCAD commands.
 
