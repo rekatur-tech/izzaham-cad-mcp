@@ -33,8 +33,8 @@ Izzaham CAD lets the AI you already use read the drawing open in AutoCAD and, wh
 | Ask in English or Malay. Short requests are answered on your PC with no AI. | A change the AI planned waits for your approval, with a preview. |
 | ![A picture of the drawing](screenshots/3-drawing-picture.png) | ![Quick draw](screenshots/4-quick-draw.png) |
 | The AI sees the same picture of the drawing you do. | Quick draw: one-click jobs on your selection. |
-| ![AutoCAD beside the panel](screenshots/5-beside-autocad.png) | ![Rooms against UBBL](screenshots/6-rooms-ubbl.png) |
-| AutoCAD moves over to make room for the panel. | Every room with its area and width against UBBL by-law 39. |
+| ![AutoCAD beside the panel](screenshots/5-beside-autocad.png) | |
+| AutoCAD moves over to make room for the panel. | |
 
 Screenshots use a made-up house drawn for this purpose.
 
