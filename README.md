@@ -4,7 +4,7 @@
 
 Izzaham CAD lets the AI you already use read the drawing open in AutoCAD and, when you switch drawing on, draw in it on your own layers. It checks your plans against UBBL (Malaysia), automates the repeat drafting work, and keeps you in control: off-standard work waits for your approval, and every batch is one Ctrl+Z.
 
-[Try 7 days free](https://licence.rekatur.com/v1/trial) · [Buy (RM15 first 30 days)](https://rekatur.com/izzaham-cad#buy) · [Setup guide](docs/setup.md) · [Website](https://rekatur.com/izzaham-cad)
+[Try 7 days free](https://licence.rekatur.com/v1/trial) · [Buy (RM15 first 30 days)](https://rekatur.com/izzaham-cad#buy) · [Setup guide](https://rekatur.com/izzaham-cad-setup) · [Website](https://rekatur.com/izzaham-cad)
 
 ![Izzaham CAD side panel beside AutoCAD](screenshots/hero.png)
 
