@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "izzaham-cad": {
+      "command": "C:\\Users\\YOU\\AppData\\Local\\Programs\\Izzaham CAD\\python\\python.exe",
+      "args": ["-m", "izzaham_cad.mcp.server"]
+    }
+  }
+}
